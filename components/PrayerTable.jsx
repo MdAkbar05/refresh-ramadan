@@ -15,7 +15,7 @@ export default function PrayerTable({ times, fmt12, nextKey, currentMinutes }) {
       <div className="px-5 py-3.5 border-b border-white/5 flex items-center gap-2.5">
         <span className="text-base">🕌</span>
         <span className="text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-300">
-          5 Daily Prayers
+          5 Daily Prayers Start from
         </span>
       </div>
 

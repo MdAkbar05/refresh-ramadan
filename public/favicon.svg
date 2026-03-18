@@ -1,0 +1,36 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#0A0E1C"/>
+
+  <!-- Subtle starfield -->
+  <circle cx="120" cy="110" r="3" fill="#F6C96B" opacity="0.5"/>
+  <circle cx="380" cy="88"  r="2" fill="#A8B8D0" opacity="0.5"/>
+  <circle cx="420" cy="390" r="2.5" fill="#F6C96B" opacity="0.4"/>
+  <circle cx="90"  cy="370" r="2" fill="#A8B8D0" opacity="0.4"/>
+  <circle cx="440" cy="200" r="1.8" fill="#A8B8D0" opacity="0.35"/>
+  <circle cx="70"  cy="220" r="1.5" fill="#F6C96B" opacity="0.3"/>
+
+  <!-- Moon glow halo -->
+  <circle cx="256" cy="256" r="170" fill="#1E2640" filter="url(#glow)"/>
+
+  <!-- Crescent cutout -->
+  <circle cx="210" cy="232" r="138" fill="#0A0E1C"/>
+
+  <!-- Ring -->
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#F6C96B" stroke-width="3" opacity="0.3"/>
+
+  <!-- Crescent amber -->
+  <path d="M 256 86 A 170 170 0 1 1 256 426 A 138 138 0 1 0 256 86 Z"
+        fill="#F6C96B" filter="url(#glow)" opacity="0.95"/>
+
+  <!-- Highlight star inside crescent -->
+  <circle cx="330" cy="175" r="10" fill="#FFF8E7" opacity="0.9"/>
+  <circle cx="330" cy="175" r="5"  fill="#FFFFFF" opacity="0.95"/>
+</svg>
